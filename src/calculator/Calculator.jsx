@@ -51,7 +51,7 @@ const bol = () => {
           <Button title="Topla" onPress={topla} />
           <Button title="Çıkar" onPress={cikar} />
           <Button title="Çarp" onPress={carp} />
-          <Button title="Böl" onPress={bol} />
+          <Button title="Bölme" onPress={bol} />
         </View>
         <Text style={styles.result}>Sonuç: {sonuc}</Text>
     </View>
