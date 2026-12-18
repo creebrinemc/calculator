@@ -1,4 +1,5 @@
 import { StyleSheet, Text, View, TextInput, Button } from 'react-native'
+import { SafeAreaView } from 'react-native-safe-area-context';
 import React from 'react'
 
 import { useState } from 'react'
@@ -31,8 +32,9 @@ const bol = () => {
 }
 
   return (
+   <SafeAreaView style={{ flex: 1 }}>  
     <View style={styles.container}>
-        <text style={styles.title}>Hesap Makinesi</text>
+        <Text style={styles.title}>Hesap Makinesi</Text>
         <TextInput
           style={styles.input}
           placeholder="Sayı 1"
@@ -55,9 +57,42 @@ const bol = () => {
         </View>
         <Text style={styles.result}>Sonuç: {sonuc}</Text>
     </View>
+  </SafeAreaView>
   )
 }
 
 export default Calculator
 
-const styles = StyleSheet.create({})
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    padding: 20,
+  },
+  title: {
+    fontSize: 24,
+    fontWeight: 'bold',
+    textAlign: 'center',
+    marginBottom: 20,
+  },
+  input: {
+    width: '100%',
+    height: 40,
+    borderColor: 'gray',
+    borderWidth: 1,
+    borderRadius: 10,
+    marginBottom: 10,
+    padding: 15,
+  },
+  buttonContainer: {
+    gap: 10,
+    marginBottom: 20,
+  },
+  result: {
+    fontSize: 18,
+    fontWeight: 'bold',
+    textAlign: 'center',
+    marginBottom: 30,
+  }, 
+})
